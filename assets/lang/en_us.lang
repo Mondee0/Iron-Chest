@@ -1,0 +1,17 @@
+mod.iron_chest.name = Iron Chest
+mod.iron_chest.description = Larger storage chests made of iron, gold and diamond.
+
+block.iron_chest.iron_chest = Iron Chest
+block.iron_chest.gold_chest = Gold Chest
+block.iron_chest.diamond_chest = Diamond Chest
+block.iron_chest.crystal_chest = Crystal Chest
+
+item.iron_chest.iron_chest = Iron Chest
+item.iron_chest.gold_chest = Gold Chest
+item.iron_chest.diamond_chest = Diamond Chest
+item.iron_chest.crystal_chest = Crystal Chest
+
+menu.iron_chest.iron_chest = Iron Chest
+menu.iron_chest.gold_chest = Gold Chest
+menu.iron_chest.diamond_chest = Diamond Chest
+menu.iron_chest.crystal_chest = Crystal Chest

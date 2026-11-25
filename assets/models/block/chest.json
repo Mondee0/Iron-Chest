@@ -1,0 +1,44 @@
+{
+  "format_version": "26.3",
+  "textures": {
+    "texture": "iron_chest:block/iron_chest"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 9, 15],
+      "faces": {
+        "north": { "uv": [14, 33, 28, 43], "texture": "#texture" },
+        "east":  { "uv": [0, 33, 14, 43], "texture": "#texture" },
+        "south": { "uv": [42, 33, 56, 43], "texture": "#texture" },
+        "west":  { "uv": [28, 33, 42, 43], "texture": "#texture" },
+        "up":    { "uv": [14, 19, 28, 33], "texture": "#texture" },
+        "down":  { "uv": [28, 19, 42, 33], "texture": "#texture" }
+      }
+    },
+    {
+      "from": [1, 9, 1],
+      "to": [15, 14, 15],
+      "faces": {
+        "north": { "uv": [14, 14, 28, 19], "texture": "#texture" },
+        "east":  { "uv": [0, 14, 14, 19], "texture": "#texture" },
+        "south": { "uv": [42, 14, 56, 19], "texture": "#texture" },
+        "west":  { "uv": [28, 14, 42, 19], "texture": "#texture" },
+        "up":    { "uv": [14, 0, 28, 14], "texture": "#texture" },
+        "down":  { "uv": [28, 0, 42, 14], "texture": "#texture" }
+      }
+    },
+    {
+      "from": [7, 7, 0],
+      "to": [9, 11, 1],
+      "faces": {
+        "north": { "uv": [20, 17, 22, 21], "texture": "#texture" },
+        "east":  { "uv": [20, 17, 21, 21], "texture": "#texture" },
+        "south": { "uv": [20, 17, 22, 21], "texture": "#texture" },
+        "west":  { "uv": [21, 17, 22, 21], "texture": "#texture" },
+        "up":    { "uv": [20, 17, 22, 18], "texture": "#texture" },
+        "down":  { "uv": [20, 20, 22, 21], "texture": "#texture" }
+      }
+    }
+  ]
+}
