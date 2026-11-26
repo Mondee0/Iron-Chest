@@ -1,0 +1,16 @@
+[package]
+name = "iron_chest"
+version = "26.11.7"
+edition = "2024"
+repository = "https://github.com/Mondee0/Iron-Chest"
+authors = ["Cloud"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+weft_sdk = { path = "../../crates/sdk" }
+base_api = { path = "../base/api" }
+
+[profile.release]
+debug = "line-tables-only"
