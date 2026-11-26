@@ -1,5 +1,7 @@
 mod.iron_chest.name = Iron Chest
+mod.iron_chest.authors = Cloud
 mod.iron_chest.description = Larger storage chests made of iron, gold and diamond.
+mod.iron_chest.url = https://github.com/Mondee0/Iron-Chest
 
 block.iron_chest.iron_chest = Iron Chest
 block.iron_chest.gold_chest = Gold Chest
