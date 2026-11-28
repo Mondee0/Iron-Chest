@@ -1,6 +1,6 @@
 [package]
 name = "iron_chest"
-version = "26.11.7"
+version = "26.11.8"
 edition = "2024"
 repository = "https://github.com/Mondee0/Iron-Chest"
 authors = ["Cloud"]
